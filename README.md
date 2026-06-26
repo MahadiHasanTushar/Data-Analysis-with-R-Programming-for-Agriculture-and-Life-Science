@@ -1,0 +1,2 @@
+# Data-Analysis-with-R-Programming-for-Agriculture-and-Life-Science
+Plant geneticist and crop breeding researcher focused on quantitative genetics, molecular breeding, and abiotic stress tolerance. Experienced in wheat and rice improvement, AMMI/GGE analysis, QTL mapping, marker-assisted selection, and field-based breeding. Interested in climate-resilient crop development using statistical and molecular tools.
